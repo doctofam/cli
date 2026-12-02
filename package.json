@@ -1,10 +1,13 @@
 {
   "name": "doctofam",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": false,
   "description": "DoctoFam CLI — manage the patients, appointments, invoices and payments of your clinic from the terminal",
   "license": "Apache-2.0",
-  "repository": "github:doctofam/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doctofam/cli.git"
+  },
   "homepage": "https://www.doctofam.com/",
   "author": "Doctofam",
   "type": "module",
@@ -14,7 +17,7 @@
   },
   "main": "./dist/index.js",
   "bin": {
-    "doctofam": "./bin/doctofam.js"
+    "doctofam": "bin/doctofam.js"
   },
   "engines": {
     "node": ">=18.0.0"
